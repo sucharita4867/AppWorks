@@ -7,7 +7,7 @@ const Banner = () => {
     window.location.href = "https://play.google.com/store/apps?hl=en";
   };
   const appStoreClick = () => {
-    window.localStorage.href =
+    window.location.href =
       "https://apps.apple.com/bj/developer/apple/id284417353?mt=12";
   };
   return (
@@ -32,7 +32,7 @@ const Banner = () => {
           </div>
           <div onClick={appStoreClick} className="btn p-3 md:p-6 rounded-sm">
             <img src={appStoreImg} alt="" />
-            <button className="">App Store (incomplete)</button>
+            <button className="">App Store</button>
           </div>
         </div>
         <div className="flex justify-center mt-4">

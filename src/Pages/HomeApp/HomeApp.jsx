@@ -1,15 +1,21 @@
 import React from "react";
 import { FaStar } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa6";
 import { LuDownload } from "react-icons/lu";
 const HomeApp = ({ data }) => {
   console.log(data);
   return (
-    <div>
-      <h1>Trending Apps</h1>
-      <p>Explore All Trending Apps on the Market developed by us</p>
-      <div className="text-center border grid grid-cols-4 gap-5 p-2">
+    <div className="py-10 bg-[#d2d2d25e]">
+      <h1 className="text-5xl font-semibold text-center">Trending Apps</h1>
+      <p className="text-center mt-4 text-gray-600">
+        Explore All Trending Apps on the Market developed by us
+      </p>
+      <div className="text-center grid lg:grid-cols-4 md:grid-cols-1 sm:grid-cols-1 gap-5 p-2  w-[85%] mx-auto mt-6 justify-center">
         {data.map((singleData) => (
-          <div key={singleData.title} className="card w-68 border p-4">
+          <div
+            key={singleData.title}
+            className="card w-68 p-4 shadow-xl/30 bg-white"
+          >
             <figure className=" h-[80%] rounded-xl">
               <img className=" h-full w-fit" src={singleData.image} />
             </figure>
@@ -34,6 +40,9 @@ const HomeApp = ({ data }) => {
             </div>
           </div>
         ))}
+      </div>
+      <div className="bg-linear-to-t from-[#9F62F2] to-[#632EE3] flex p-3 justify-center items-center gap-2 text-white rounded-sm w-[10%] mx-auto mt-4">
+        <a className="">Show All</a>
       </div>
     </div>
   );
