@@ -12,35 +12,38 @@ const Banner = () => {
   };
   return (
     <div className=" text-center">
-      <div className="pt-10 px-10 bg-[#d2d2d25e]">
-        <h1 className="text-7xl font-semibold w-[55%] mx-auto">
+      <div className="pt-10 md:px-10 px-5 bg-[#d2d2d25e]">
+        <h1 className="md:text-7xl text-5xl font-semibold md:w-[55%] mx-auto">
           We Build <span className="font-bold text-[#9F62F2]">Productive</span>{" "}
           Apps
         </h1>
-        <p className=" text-gray-600 mt-5 w-[80%] mx-auto">
+        <p className=" text-gray-600 mt-5 md:w-[80%] mx-auto">
           At HERO.IO, we craft innovative apps designed to make everyday life
           simpler, smarter, and more exciting. Our goal is to turn your ideas
           into digital experiences that truly make an impact.
         </p>
-        <div className="mt-4">
-          <div onClick={playStoreClick} className="btn mr-4 p-6  rounded-sm">
+        <div className="mt-4 flex items-center justify-center">
+          <div
+            onClick={playStoreClick}
+            className="btn md:mr-4 p-3 md:p-6 mr-2  rounded-sm"
+          >
             <img src={playStoreImg} alt="" />
             <button>Google Play</button>
           </div>
-          <div onClick={appStoreClick} className="btn p-6 rounded-sm">
+          <div onClick={appStoreClick} className="btn p-3 md:p-6 rounded-sm">
             <img src={appStoreImg} alt="" />
             <button className="">App Store (incomplete)</button>
           </div>
         </div>
-        <div className="border flex justify-center mt-4">
-          <img className="border" src={heroImg} alt="" />
+        <div className="flex justify-center mt-4">
+          <img className="" src={heroImg} alt="" />
         </div>
       </div>
-      <div className="p-10 bg-linear-to-t from-[#9F62F2] to-[#632EE3] text-white">
-        <h1 className="text-5xl font-medium w-[100%]">
+      <div className="md:p-10 p-5 bg-linear-to-t from-[#9F62F2] to-[#632EE3] text-white">
+        <h1 className="text-5xl font-medium ">
           Trusted by Millions, Built for You
         </h1>
-        <div className="flex justify-around mt-6">
+        <div className=" md:flex  space-y-4 justify-around mt-6">
           <div>
             <p>Total Downloads</p>
             <p className="text-5xl font-bold my-2">29.6M</p>

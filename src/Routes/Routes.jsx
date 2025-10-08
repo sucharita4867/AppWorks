@@ -3,6 +3,21 @@ import { createBrowserRouter } from "react-router";
 import Root from "../Pages/Root/Root";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Home from "../Pages/Home/home";
+
+// const lodeData = async () => {
+//   const response = await fetch(
+//     "https://raw.githubusercontent.com/ProgrammingHero1/boi-poka-Book-Vibe-Resources/refs/heads/main/data/booksData.json"
+//   );
+//   const data = await response.json();
+//   return data;
+// };
+
+const lodeData = async () => {
+  const response = await fetch("./AppData.json");
+  const data = await response.json();
+  return data;
+};
+
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -11,6 +26,7 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
+        loader: lodeData,
         path: "/",
         Component: Home,
       },

@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://i.ibb.co/DHDmWPsV/light-Room.png",
+    "title": "Adobe Lightroom",
+    "companyName": "Adobe Inc.",
+    "id": 1,
+    "description": "Lightroom is a powerful photo editor with pro tools, one-tap presets, healing brush, and RAW support to enhance images effortlessly.",
+    "size": 90,
+    "reviews": 150000,
+    "ratingAvg": 4.8,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 135000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/xq2GyKyw/snapseed.png",
+    "title": "Snapseed",
+    "companyName": "Google LLC",
+    "id": 2,
+    "description": "Snapseed offers professional photo editing tools like curves, selective adjust, healing, and filters in a clean, intuitive interface.",
+    "size": 55,
+    "reviews": 120000,
+    "ratingAvg": 4.7,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 7000 },
+      { "name": "4 star", "count": 28000 },
+      { "name": "5 star", "count": 82000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/s95d0Xs9/ChatBox.webp",
+    "title": "ChatBox",
+    "companyName": "SoftTech Ltd.",
+    "id": 1,
+    "description": "ChatBox is a secure messaging app that allows users to send texts, photos, and files instantly. It supports group chats, voice messages, and private encrypted conversations for safe communication anytime, anywhere.",
+    "size": 45,
+    "reviews": 1200,
+    "ratingAvg": 4.3,
+    "downloads": "50K",
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Y4KwDnrP/photomagic2.jpg",
+    "title": "PhotoMagic",
+    "companyName": "Pixel Studio",
+    "id": 2,
+    "description": "PhotoMagic is a simple photo editing app with powerful tools. Users can crop, filter, add text, and enhance pictures. It provides easy sharing, professional presets, and quick editing features for beginners and experts alike.",
+    "size": 60,
+    "reviews": 980,
+    "ratingAvg": 4.6,
+    "downloads": "75K",
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 480 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/4RVDW4Mw/VSCO.png",
+    "title": "VSCO",
+    "companyName": "VSCO",
+    "id": 3,
+    "description": "VSCO is a photo editing app with film-like presets, advanced tools, and a creative community to share your photographic journey.",
+    "size": 65,
+    "reviews": 90000,
+    "ratingAvg": 4.5,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 67000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/LzNPxvHq/PicsArt.png",
+    "title": "PicsArt",
+    "companyName": "PicsArt, Inc.",
+    "id": 4,
+    "description": "PicsArt combines photo editor, collage maker, and drawing tools with stickers, filters, and community content in one app.",
+    "size": 100,
+    "reviews": 200000,
+    "ratingAvg": 4.6,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 135000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/9m8jm3dT/un-Candy-Crush-Saga.png",
+    "title": "Candy Crush Saga",
+    "companyName": "King",
+    "id": 9,
+    "description": "Candy Crush Saga is a fun puzzle matching game with hundreds of colorful levels, challenges, and boosters. Players match candies, unlock rewards, and progress through exciting worlds full of adventure and fun.",
+    "size": 95,
+    "reviews": 250000,
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 123000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/TBK572qF/Subway-Surfers.webp",
+    "title": "Subway Surfers",
+    "companyName": "SYBO Games",
+    "id": 10,
+    "description": "Subway Surfers is an endless runner game where players dash, jump, and dodge obstacles while collecting coins. It features colorful graphics, weekly challenges, and exciting updates with new characters and worlds.",
+    "size": 130,
+    "reviews": 300000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 35000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 150000 }
+    ]
+  }
+]
