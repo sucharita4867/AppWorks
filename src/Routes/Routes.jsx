@@ -38,6 +38,10 @@ export const router = createBrowserRouter([
         path: "/appDetails/:id",
         element: <AppDetails></AppDetails>,
       },
+      {
+        path: "*",
+        Component: ErrorPage,
+      },
     ],
   },
 ]);

@@ -1,6 +1,8 @@
 import React from "react";
 import { useEffect, useState } from "react";
 import { IoSearch } from "react-icons/io5";
+import { LuDownload } from "react-icons/lu";
+import { FaStar } from "react-icons/fa6";
 const parseDownloads = (d) => {
   if (!d) return 0;
   if (d.endsWith("K")) return parseFloat(d) * 1_000;
@@ -39,7 +41,7 @@ const Installation = () => {
   };
 
   return (
-    <div className="mt-4">
+    <div className="mt-4 bg-[#d2d2d25e]">
       <h1 className="text-5xl font-semibold text-center">
         Your Installed Apps
       </h1>
@@ -63,25 +65,35 @@ const Installation = () => {
           </select>
         </label>
       </div>
-      <div className="border w-[85%] mx-auto mt-4 space-y-2">
+      <div className=" w-[85%] mx-auto mt-4 space-y-3">
         {sortedItem.map((item) => (
-          <div
-            key={item.id}
-            className="card card-side bg-base-100 shadow-sm border"
-          >
+          <div key={item.id} className="card card-side bg-base-100 shadow-sm ">
             <img
-              className="w-40 h-28 object-cover"
+              className="w-40 h-fit object-cover p-3"
               src={item.image}
               alt={item.title}
             />
-            <div className="card-body">
-              <h2 className="card-title">{item.title}</h2>
-              <h2 className="card-title">{item.downloads}</h2>
-              <p>Click the button to watch on Jetflix app.</p>
-              <div className="card-actions justify-end">
+            <div className="card-body flex flex-row place-content-between items-center ">
+              <div>
+                <h2 className="card-title">{item.title}</h2>
+                <div className="flex gap-4 mt-2">
+                  <span className="flex gap-1 items-center text-[#00D390]">
+                    <LuDownload />
+                    <h2 className="card-title">{item.downloads}</h2>
+                  </span>
+                  <span className="flex gap-1 items-center text-[#FF8811]">
+                    <FaStar />
+                    <h2 className="card-title">{item.ratingAvg}</h2>
+                  </span>
+                  <span className="flex gap-1 items-center text-[#b6b3b3]">
+                    <h2 className="card-title">{item.reviews}</h2>
+                  </span>
+                </div>
+              </div>
+              <div className="">
                 <button
                   onClick={() => handleRemove(item.id)}
-                  className="btn btn-primary"
+                  className="btn bg-[#00d390] text-white"
                 >
                   unInstal
                 </button>
