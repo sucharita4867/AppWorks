@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import HomeApp from "../HomeApp/HomeApp";
+import Apps from "../Apps/Apps";
 
 const HomeApps = ({ data }) => {
   return (
@@ -9,6 +10,7 @@ const HomeApps = ({ data }) => {
           <HomeApp key={singleData.title} singleData={singleData}></HomeApp>
         ))} */}
         <HomeApp data={data}></HomeApp>
+        <Apps data={data}></Apps>
       </Suspense>
     </div>
   );

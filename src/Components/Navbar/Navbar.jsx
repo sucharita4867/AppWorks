@@ -1,22 +1,29 @@
 import React from "react";
 import logoImg from "../../assets/logo.png";
 import { FaGithub } from "react-icons/fa6";
+import { Link, NavLink } from "react-router";
 const Navbar = () => {
   const links = (
     <>
-      <li className="m-2">Home</li>
-      <li className="m-2">Apps</li>
-      <li className="m-2">Installation</li>
+      <li className="m-2">
+        <NavLink to="/"> Home</NavLink>
+      </li>
+      <li className="m-2">
+        <NavLink to="/apps">Apps</NavLink>
+      </li>
+      <li className="m-2">
+        <NavLink to="/Installation">Installation</NavLink>
+      </li>
     </>
   );
   const handleClick = () => {
     window.location.href = "https://github.com/sucharita4867";
   };
   return (
-    <div className="navbar bg-base-100 shadow-sm w-[85%] mx-auto">
+    <div className="navbar shadow-sm w-[85%] mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
-          <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+          <div tabIndex={0} role="button" className=" lg:hidden">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               className="h-5 w-5"
@@ -42,7 +49,9 @@ const Navbar = () => {
         </div>
         <div className="flex  items-center gap-2 btn bg-white border-none">
           <img className="md:w-[60%] w-[20%] h-[70%]" src={logoImg} alt="" />
-          <a className="text-xl">HERO.IO</a>
+          <Link to="/" className="text-xl">
+            HERO.IO
+          </Link>
         </div>
       </div>
       <div className="navbar-center hidden lg:flex">
@@ -54,7 +63,7 @@ const Navbar = () => {
           className="bg-linear-to-t from-[#9F62F2] to-[#632EE3] flex p-3 justify-center items-center gap-2 text-white rounded-sm"
         >
           <FaGithub />
-          <a className="">Contribute</a>
+          <NavLink>Contribute</NavLink>
         </div>
       </div>
     </div>

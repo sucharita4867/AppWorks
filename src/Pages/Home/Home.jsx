@@ -5,7 +5,6 @@ import { useLoaderData } from "react-router";
 
 const Home = () => {
   const data = useLoaderData();
-  console.log(data);
   // const homeAppPromise = fetch("./AppData.json")
   //   .then((res) => res.json())
   //   .then((data) => console.log(data));
