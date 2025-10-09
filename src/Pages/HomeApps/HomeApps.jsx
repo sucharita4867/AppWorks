@@ -3,6 +3,7 @@ import HomeApp from "../HomeApp/HomeApp";
 import Apps from "../Apps/Apps";
 
 const HomeApps = ({ data }) => {
+  console.log(data);
   return (
     <div>
       <Suspense fallback={<p>Loading...</p>}>

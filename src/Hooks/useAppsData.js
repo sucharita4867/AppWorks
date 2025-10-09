@@ -8,7 +8,7 @@ const useAppData = () => {
 
   useEffect(() => {
     setLoading(true);
-    axios("../AppData.json")
+    axios("../AppPageData.json")
       .then((data) => setApps(data.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));

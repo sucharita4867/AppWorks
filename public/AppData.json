@@ -1,146 +1,146 @@
 [
   {
-    "image": "https://i.ibb.co/DHDmWPsV/light-Room.png",
-    "title": "Adobe Lightroom",
-    "companyName": "Adobe Inc.",
+    "image": "https://i.postimg.cc/8cFdx8mF/CapCut.jpg",
+    "title": "CapCut",
+    "companyName": "Bytedance Pte. Ltd.",
     "id": 1,
-    "description": "Lightroom is a powerful photo editor with pro tools, one-tap presets, healing brush, and RAW support to enhance images effortlessly.",
-    "size": 90,
+    "description": "CapCut is a video editing app with advanced tools, effects, filters, and music to create stunning videos easily.",
+    "size": 110,
     "reviews": "6K",
-    "ratingAvg": 4.8,
-    "downloads": "5M",
+    "ratingAvg": 4.6,
+    "downloads": "500M",
     "ratings": [
       { "name": "1 star", "count": 2000 },
       { "name": "2 star", "count": 1500 },
       { "name": "3 star", "count": 8000 },
-      { "name": "4 star", "count": 30000 },
-      { "name": "5 star", "count": 135000 }
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 40000 }
     ]
   },
   {
-    "image": "https://i.ibb.co/xq2GyKyw/snapseed.png",
-    "title": "Snapseed",
-    "companyName": "Google LLC",
+    "image": "https://i.postimg.cc/HsrHvSDk/LightX.jpg",
+    "title": "LightX",
+    "companyName": "AndOr Communications Pvt Ltd",
     "id": 2,
-    "description": "Snapseed offers professional photo editing tools like curves, selective adjust, healing, and filters in a clean, intuitive interface.",
-    "size": 55,
-    "reviews": "5.8K",
-    "ratingAvg": 4.7,
-    "downloads": "4M",
-    "ratings": [
-      { "name": "1 star", "count": 1800 },
-      { "name": "2 star", "count": 1200 },
-      { "name": "3 star", "count": 7000 },
-      { "name": "4 star", "count": 28000 },
-      { "name": "5 star", "count": 82000 }
-    ]
-  },
-  {
-    "image": "https://i.ibb.co/s95d0Xs9/ChatBox.webp",
-    "title": "ChatBox",
-    "companyName": "SoftTech Ltd.",
-    "id": 3,
-    "description": "ChatBox is a secure messaging app that allows users to send texts, photos, and files instantly. It supports group chats, voice messages, and private encrypted conversations for safe communication anytime, anywhere.",
-    "size": 45,
-    "reviews": "5.4K",
-    "ratingAvg": 4.3,
-    "downloads": "50K",
-    "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 150 },
-      { "name": "4 star", "count": 400 },
-      { "name": "5 star", "count": 450 }
-    ]
-  },
-  {
-    "image": "https://i.ibb.co/Y4KwDnrP/photomagic2.jpg",
-    "title": "PhotoMagic",
-    "companyName": "Pixel Studio",
-    "id": 4,
-    "description": "PhotoMagic is a simple photo editing app with powerful tools. Users can crop, filter, add text, and enhance pictures. It provides easy sharing, professional presets, and quick editing features for beginners and experts alike.",
-    "size": 60,
-    "reviews": "5.1K",
-    "ratingAvg": 4.6,
-    "downloads": "75K",
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 60 },
-      { "name": "3 star", "count": 90 },
-      { "name": "4 star", "count": 300 },
-      { "name": "5 star", "count": 480 }
-    ]
-  },
-  {
-    "image": "https://i.ibb.co/4RVDW4Mw/VSCO.png",
-    "title": "VSCO",
-    "companyName": "VSCO",
-    "id": 5,
-    "description": "VSCO is a photo editing app with film-like presets, advanced tools, and a creative community to share your photographic journey.",
-    "size": 65,
-    "reviews": "7K",
+    "description": "LightX is a photo editor and collage maker app that lets users apply artistic filters, cutout objects, and retouch photos.",
+    "size": 95,
+    "reviews": "5K",
     "ratingAvg": 4.5,
-    "downloads": "3M",
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/V63yxwPp/Prisma.jpg",
+    "title": "Prisma",
+    "companyName": "Prisma Labs, Inc.",
+    "id": 3,
+    "description": "Prisma transforms your photos into artworks using the styles of famous artists with AI-powered filters and effects.",
+    "size": 70,
+    "reviews": "4.5K",
+    "ratingAvg": 4.6,
+    "downloads": "30M",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Lsnb2WT0/Canva.jpg",
+    "title": "Canva",
+    "companyName": "Canva",
+    "id": 4,
+    "description": "Canva is a graphic design app that allows you to create social media posts, presentations, posters, and other visual content easily.",
+    "size": 130,
+    "reviews": "7K",
+    "ratingAvg": 4.7,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 50000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/3J8936r6/Discord.jpg",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 5,
+    "description": "Discord is a messaging app for communities, gamers, and friends with text, voice, video chats, and private servers.",
+    "size": 80,
+    "reviews": "6.5K",
+    "ratingAvg": 4.4,
+    "downloads": "200M",
     "ratings": [
       { "name": "1 star", "count": 1200 },
       { "name": "2 star", "count": 1000 },
       { "name": "3 star", "count": 5000 },
-      { "name": "4 star", "count": 20000 },
-      { "name": "5 star", "count": 67000 }
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 40000 }
     ]
   },
   {
-    "image": "https://i.ibb.co/LzNPxvHq/PicsArt.png",
-    "title": "PicsArt",
-    "companyName": "PicsArt, Inc.",
+    "image": "https://i.postimg.cc/2S45THh5/chatgpt.jpg",
+    "title": "ChatGPT",
+    "companyName": "OpenAI",
     "id": 6,
-    "description": "PicsArt combines photo editor, collage maker, and drawing tools with stickers, filters, and community content in one app.",
-    "size": 100,
-    "reviews": "7.5K",
-    "ratingAvg": 4.6,
-    "downloads": "8M",
+    "description": "ChatGPT is an AI-powered conversational assistant that can answer questions, provide explanations, generate content, and help with various tasks in natural language.",
+    "size": 120,
+    "reviews": "10K",
+    "ratingAvg": 4.8,
+    "downloads": "100M",
     "ratings": [
-      { "name": "1 star", "count": 3000 },
-      { "name": "2 star", "count": 2500 },
-      { "name": "3 star", "count": 12000 },
-      { "name": "4 star", "count": 50000 },
-      { "name": "5 star", "count": 135000 }
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 7000 },
+      { "name": "5 star", "count": 25000 }
     ]
   },
   {
-    "image": "https://i.ibb.co/1f6Dq2pd/game.png",
-    "title": "Candy Crush Saga",
-    "companyName": "King",
+    "image": "https://i.postimg.cc/d1z14gHc/Temple-Run.jpg",
+    "title": "Temple Run 2",
+    "companyName": "Imangi Studios",
     "id": 7,
-    "description": "Candy Crush Saga is a fun puzzle matching game with hundreds of colorful levels, challenges, and boosters. Players match candies, unlock rewards, and progress through exciting worlds full of adventure and fun.",
-    "size": 95,
-    "reviews": "8K",
+    "description": "Temple Run 2 is an endless runner game where you navigate obstacles, collect coins, and complete missions across challenging environments.",
+    "size": 90,
+    "reviews": "9K",
     "ratingAvg": 4.6,
-    "downloads": "1B",
+    "downloads": "400M",
     "ratings": [
-      { "name": "1 star", "count": 15000 },
-      { "name": "2 star", "count": 12000 },
-      { "name": "3 star", "count": 30000 },
-      { "name": "4 star", "count": 70000 },
-      { "name": "5 star", "count": 123000 }
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 45000 }
     ]
   },
   {
-    "image": "https://i.ibb.co/TBK572qF/Subway-Surfers.webp",
-    "title": "Subway Surfers",
-    "companyName": "SYBO Games",
+    "image": "https://i.postimg.cc/CLR7Z8DG/Grok-AI.jpg",
+    "title": "Grok AI",
+    "companyName": "Anthropic",
     "id": 8,
-    "description": "Subway Surfers is an endless runner game where players dash, jump, and dodge obstacles while collecting coins. It features colorful graphics, weekly challenges, and exciting updates with new characters and worlds.",
-    "size": 130,
-    "reviews": "9K",
-    "ratingAvg": 4.5,
-    "downloads": "1B",
+    "description": "Grok AI is a smart AI assistant that helps users with conversations, content generation, coding help, and knowledge retrieval in a fast and intuitive way.",
+    "size": 100,
+    "reviews": "4K",
+    "ratingAvg": 4.7,
+    "downloads": "20M",
     "ratings": [
-      { "name": "1 star", "count": 20000 },
-      { "name": "2 star", "count": 15000 },
-      { "name": "3 star", "count": 35000 },
-      { "name": "4 star", "count": 80000 },
-      { "name": "5 star", "count": 150000 }
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 10000 }
     ]
   }
 ]

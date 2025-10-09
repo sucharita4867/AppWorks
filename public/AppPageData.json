@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.postimg.cc/VsH1fsG1/what.png",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 1,
+    "description": "WhatsApp is a fast, simple, and secure messaging app to connect with friends and family. It offers text, voice, video calls, and group chat with end-to-end encryption.",
+    "size": 80,
+    "reviews": "12K",
+    "ratingAvg": 4.7,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 500000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Dz403j3c/Facebook.jpg",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "Facebook helps you connect with friends, share updates, photos, and videos, and join communities. Stay in touch with what matters most.",
+    "size": 120,
+    "reviews": "15K",
+    "ratingAvg": 4.4,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 90000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 600000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/xTF9jvRz/Instagram.jpg",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 3,
+    "description": "Instagram is a photo and video sharing app where you can post stories, reels, and explore creative content from around the world.",
+    "size": 95,
+    "reviews": "14K",
+    "ratingAvg": 4.6,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 550000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/3JkPBPXX/YouTube.jpg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 4,
+    "description": "YouTube is the world's largest video platform where you can watch, upload, and share videos. Discover music, tutorials, movies, and more.",
+    "size": 150,
+    "reviews": "20K",
+    "ratingAvg": 4.7,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 1000000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/2SDNS0Wn/Gmail.jpg",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Gmail is a secure and reliable email app with powerful spam protection, real-time notifications, and easy organization.",
+    "size": 70,
+    "reviews": "11K",
+    "ratingAvg": 4.6,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 800000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/9QWgkKTn/Google-Maps.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "Google Maps provides navigation, real-time traffic updates, transit info, and local discovery with street view.",
+    "size": 85,
+    "reviews": "10K",
+    "ratingAvg": 4.7,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 90000 },
+      { "name": "5 star", "count": 400000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Dyfq3Tj0/TikTok.jpg",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 7,
+    "description": "TikTok is a short video app that lets users create, share, and watch entertaining clips with music, effects, and filters.",
+    "size": 120,
+    "reviews": "13K",
+    "ratingAvg": 4.5,
+    "downloads": "3B",
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 35000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 250000 },
+      { "name": "5 star", "count": 700000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/dtXDNPg5/Twitter.jpg",
+    "title": "Twitter (X)",
+    "companyName": "X Corp.",
+    "id": 8,
+    "description": "Twitter is a social app for sharing thoughts, news, and trends in real time. Join conversations and follow what matters to you.",
+    "size": 80,
+    "reviews": "9K",
+    "ratingAvg": 4.3,
+    "downloads": "2B",
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 400000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/R00SvPr6/LinkedIn.jpg",
+    "title": "LinkedIn",
+    "companyName": "Microsoft",
+    "id": 9,
+    "description": "LinkedIn is the world’s largest professional networking app to build connections, showcase skills, and find career opportunities.",
+    "size": 100,
+    "reviews": "8K",
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/YCCKFhXt/Netflix.jpg",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 10,
+    "description": "Netflix is a streaming service offering movies, TV shows, and documentaries to watch instantly on your phone.",
+    "size": 180,
+    "reviews": "12K",
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 400000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/PxkSm7t1/Spotify.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 11,
+    "description": "Spotify lets you stream millions of songs, discover new music, and create personalized playlists for any mood or activity.",
+    "size": 110,
+    "reviews": "14K",
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 500000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/DzcXMprr/Telegram.jpg",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 12,
+    "description": "Telegram is a cloud-based messaging app with fast speed, secure chats, and unlimited file sharing across devices.",
+    "size": 90,
+    "reviews": "10K",
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 350000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/52V5KChK/Zoom.jpg",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications, Inc.",
+    "id": 13,
+    "description": "Zoom is a video conferencing app for meetings, webinars, and online collaboration with chat and screen-sharing features.",
+    "size": 130,
+    "reviews": "9K",
+    "ratingAvg": 4.4,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 12000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 90000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/0NrzV5Nb/Microsoft-Teams.jpg",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft",
+    "id": 14,
+    "description": "Microsoft Teams is a collaboration app with chat, video meetings, and file sharing integrated with Microsoft 365.",
+    "size": 150,
+    "reviews": "8.5K",
+    "ratingAvg": 4.5,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 9000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 200000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/MTmXTnPv/Amazon-Shopping.jpg",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 15,
+    "description": "Amazon Shopping lets you browse, compare prices, and shop millions of products with secure payment and fast delivery.",
+    "size": 100,
+    "reviews": "13K",
+    "ratingAvg": 4.6,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 12000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 300000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/c4r4qkSR/Flipkart.jpg",
+    "title": "Flipkart",
+    "companyName": "Flipkart Internet Pvt Ltd",
+    "id": 16,
+    "description": "Flipkart is a shopping app offering a wide range of products from electronics to fashion with secure payment and discounts.",
+    "size": 85,
+    "reviews": "9.5K",
+    "ratingAvg": 4.5,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 22000 },
+      { "name": "4 star", "count": 70000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/d37MfXyZ/Paytm.jpg",
+    "title": "Paytm",
+    "companyName": "Paytm - One97 Communications Ltd.",
+    "id": 17,
+    "description": "Paytm is a digital wallet and UPI payment app to recharge, pay bills, transfer money, and shop online securely.",
+    "size": 70,
+    "reviews": "8K",
+    "ratingAvg": 4.4,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 200000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/3wRHpdxG/Ola-Cabs.jpg",
+    "title": "Ola Cabs",
+    "companyName": "Ola",
+    "id": 18,
+    "description": "Ola Cabs is a ride-hailing app offering affordable taxi, auto, and bike rides with secure payment options.",
+    "size": 65,
+    "reviews": "7.5K",
+    "ratingAvg": 4.3,
+    "downloads": "200M",
+    "ratings": [
+      { "name": "1 star", "count": 6000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 150000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Hkvhq3Tw/Uber-Eats.jpg",
+    "title": "Uber Eats",
+    "companyName": "Uber Technologies, Inc.",
+    "id": 19,
+    "description": "Uber Eats delivers food from local restaurants to your doorstep with real-time tracking and multiple payment options.",
+    "size": 120,
+    "reviews": "6.8K",
+    "ratingAvg": 4.4,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 7000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 18000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 180000 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/mkbrvTS0/zomato.jpg",
+    "title": "Zomato",
+    "companyName": "Zomato Ltd.",
+    "id": 20,
+    "description": "Zomato is a popular food delivery and restaurant discovery app offering meals from local restaurants, online ordering, table booking, and exclusive discounts.",
+    "size": 115,
+    "reviews": "7.5K",
+    "ratingAvg": 4.6,
+    "downloads": "250M",
+    "ratings": [
+      { "name": "1 star", "count": 7000 },
+      { "name": "2 star", "count": 5500 },
+      { "name": "3 star", "count": 19000 },
+      { "name": "4 star", "count": 65000 },
+      { "name": "5 star", "count": 230000 }
+    ]
+  }
+]

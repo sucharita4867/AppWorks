@@ -7,7 +7,7 @@ const HomeApp = ({ data }) => {
   return (
     <div className="py-10 bg-[#d2d2d25e]">
       <h1 className="text-5xl font-semibold text-center">Trending Apps</h1>
-      <p className="text-center mt-4 text-gray-600">
+      <p className="text-center mt-4 text-gray-600 p-2">
         Explore All Trending Apps on the Market developed by us
       </p>
       <div className="text-center grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-5 p-2  w-[85%] mx-auto mt-6 justify-center">
@@ -41,8 +41,13 @@ const HomeApp = ({ data }) => {
           </div>
         ))}
       </div>
-      <div className="bg-linear-to-t from-[#9F62F2] to-[#632EE3] flex p-3 justify-center items-center gap-2 text-white rounded-sm w-[10%] mx-auto mt-4">
-        <NavLink to="/apps">Show All</NavLink>
+      <div className=" flex justify-center items-center gap-2 text-white  mx-auto mt-4">
+        <NavLink
+          to="/apps"
+          className="bg-linear-to-t from-[#9F62F2] to-[#632EE3] px-3 py-2  rounded-sm"
+        >
+          Show All
+        </NavLink>
       </div>
     </div>
   );

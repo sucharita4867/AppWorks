@@ -6,13 +6,40 @@ const Navbar = () => {
   const links = (
     <>
       <li className="m-2">
-        <NavLink to="/"> Home</NavLink>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive
+              ? "text-[#632EE3] border-b-2 border-[#632EE3] pb-1"
+              : "text-black border-b-0"
+          }
+        >
+          Home
+        </NavLink>
       </li>
       <li className="m-2">
-        <NavLink to="/apps">Apps</NavLink>
+        <NavLink
+          to="/apps"
+          className={({ isActive }) =>
+            isActive
+              ? "text-[#632EE3] border-b-2 border-[#632EE3] pb-1"
+              : "text-black border-b-0"
+          }
+        >
+          Apps
+        </NavLink>
       </li>
       <li className="m-2">
-        <NavLink to="/Installation">Installation</NavLink>
+        <NavLink
+          to="/Installation"
+          className={({ isActive }) =>
+            isActive
+              ? "text-[#632EE3] border-b-2 border-[#632EE3] pb-1"
+              : "text-black border-b-0"
+          }
+        >
+          Installation
+        </NavLink>
       </li>
     </>
   );
@@ -20,7 +47,7 @@ const Navbar = () => {
     window.location.href = "https://github.com/sucharita4867";
   };
   return (
-    <div className="navbar shadow-sm w-[85%] mx-auto">
+    <div className="navbar w-[85%] mx-auto ">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className=" lg:hidden">
@@ -42,7 +69,7 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content   z-1 mt-3 w-52 p-2 "
           >
             {links}
           </ul>

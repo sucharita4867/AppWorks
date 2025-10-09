@@ -8,11 +8,16 @@ import Installation from "../Pages/Installation/Installation";
 import AppDetails from "../Pages/AppDetails/AppDetails";
 
 const lodeData = async () => {
-  const response = await fetch("../AppData.json");
+  const response = await fetch("../AppPageData.json");
   const data = await response.json();
   return data;
 };
-
+const appPageData = async () => {
+  const responseData = await fetch("../AppData.json");
+  const item = await responseData.json();
+  console.log(item);
+  return item;
+};
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -20,7 +25,7 @@ export const router = createBrowserRouter([
     errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
-        loader: lodeData,
+        loader: appPageData,
         path: "/",
         Component: Home,
         hydrateFallbackElement: <p>Loading...</p>,

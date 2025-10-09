@@ -41,15 +41,15 @@ const Installation = () => {
   };
 
   return (
-    <div className="mt-4 bg-[#d2d2d25e]">
+    <div className="p-10 bg-[#d2d2d25e]">
       <h1 className="text-5xl font-semibold text-center">
         Your Installed Apps
       </h1>
       <p className="text-center mt-4 text-gray-600">
         Explore All Trending Apps on the Market developed by us
       </p>
-      <div className="w-[85%] mx-auto flex justify-between items-center mt-4">
-        <h1 className="text-2xl font-semibold">
+      <div className="w-[85%] mx-auto md:flex justify-between items-center mt-4">
+        <h1 className="text-2xl font-semibold md:mb-0 lg:mb-0 mb-2">
           ({installation.length}) Apps Found
         </h1>
         <label className="form-control w-full max-w-xs">
@@ -65,11 +65,14 @@ const Installation = () => {
           </select>
         </label>
       </div>
-      <div className=" w-[85%] mx-auto mt-4 space-y-3">
+      <div className=" w-[85%] mx-auto mt-4 pb-3 space-y-3">
         {sortedItem.map((item) => (
-          <div key={item.id} className="card card-side bg-base-100 shadow-sm ">
+          <div
+            key={item.id}
+            className="card flex flex-wrap  md:flex-none card-side bg-base-100 shadow-sm "
+          >
             <img
-              className="w-40 h-fit object-cover p-3"
+              className="md:w-40 md:h-fit w-full object-cover p-3"
               src={item.image}
               alt={item.title}
             />
