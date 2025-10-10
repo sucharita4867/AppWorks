@@ -8,7 +8,7 @@ const AppError = () => {
       <figure className="flex justify-center ">
         <img className=" md:w-[10%]" src={appErrorImg} alt="" />
       </figure>
-      <h1 className="text-3xl font-bold mb-4">Oops! App Not Found</h1>
+      <h1 className="text-3xl font-bold mb-4">OPPS!! APP NOT FOUND</h1>
       <p className="mb-4">
         The app you are looking for does not exist or the ID is incorrect.
       </p>

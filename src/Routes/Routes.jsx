@@ -16,7 +16,6 @@ const lodeData = async () => {
 const appPageData = async () => {
   const responseData = await fetch("../AppData.json");
   const item = await responseData.json();
-  console.log(item);
   return item;
 };
 export const router = createBrowserRouter([
@@ -29,7 +28,7 @@ export const router = createBrowserRouter([
         loader: appPageData,
         path: "/",
         Component: Home,
-        hydrateFallbackElement: <p>Loading...</p>,
+        // hydrateFallbackElement: <p>Loading...</p>,
       },
       {
         path: "/apps",

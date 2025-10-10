@@ -1,12 +1,12 @@
 import React, { Suspense } from "react";
 import HomeApp from "../HomeApp/HomeApp";
 import Apps from "../Apps/Apps";
+import Loding from "../Loding/Loding";
 
 const HomeApps = ({ data }) => {
-  console.log(data);
   return (
     <div>
-      <Suspense fallback={<p>Loading...</p>}>
+      <Suspense fallback={<Loding />}>
         {/* {data.map((singleData) => (
           <HomeApp key={singleData.title} singleData={singleData}></HomeApp>
         ))} */}

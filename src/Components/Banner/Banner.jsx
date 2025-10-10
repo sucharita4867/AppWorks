@@ -13,7 +13,7 @@ const Banner = () => {
   return (
     <div className=" text-center">
       <div className="pt-10 md:px-10 px-5 bg-[#d2d2d25e]">
-        <h1 className="md:text-7xl text-5xl font-semibold md:w-[55%] mx-auto">
+        <h1 className="md:text-7xl text-5xl font-semibold md:w-[50%] mx-auto">
           We Build <span className="font-bold text-[#9F62F2]">Productive</span>{" "}
           Apps
         </h1>

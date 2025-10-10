@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router";
 import useAppData from "../../Hooks/useAppsData";
 import downloadImg from "../../assets/icon-downloads.png";
@@ -18,29 +18,41 @@ import {
   YAxis,
 } from "recharts";
 import AppError from "../AppError/AppError";
+import Loding from "../Loding/Loding";
+import ErrorPage from "../ErrorPage/ErrorPage";
 const AppDetails = () => {
+  const [loading, setLoading] = useState(true);
   const { id } = useParams();
   const [installed, setInstalled] = useState(false);
-  const { apps, loading } = useAppData();
+  const { apps } = useAppData();
   const app = apps.find((a) => String(a.id) === id);
-  console.log(app);
+  useEffect(() => {
+    if (apps && apps.length > 0) {
+      setLoading(false);
+    }
+    if (!app) return;
+
+    const existingList = JSON.parse(localStorage.getItem("instal")) || [];
+    const isAlreadyInstalled = existingList.some((p) => p.id === app.id);
+    setInstalled(isAlreadyInstalled);
+  }, [app, apps]);
+
   if (loading) {
-    return <p>Loading...</p>;
+    return <Loding />;
   }
-  // ============
 
   if (!app) {
     return <AppError />;
   }
 
-  // ============
+  // useEffect(() => {}, [app.id]);
 
   const handleInstallationPage = () => {
     const existingList = JSON.parse(localStorage.getItem("instal"));
     let updateList = [];
     if (existingList) {
       const isDuplicate = existingList.some((p) => p.id === app.id);
-      if (isDuplicate) return alert("alredy ache");
+      if (isDuplicate) return;
       updateList = [...existingList, app];
     } else {
       updateList.push(app);
@@ -53,6 +65,7 @@ const AppDetails = () => {
   return (
     <div className="bg-[#d2d2d25e]">
       <div className="w-[85%] mx-auto  py-10 ">
+        {!app && <ErrorPage></ErrorPage>}
         <div className="md:flex gap-8 ">
           <figure className=" md:p-3 md:w-[25%] w-full ">
             <img className="w-fit h-full rounded-md" src={app.image} alt="" />

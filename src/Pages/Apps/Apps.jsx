@@ -1,15 +1,36 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { FaGithub } from "react-icons/fa6";
 import { FaStar } from "react-icons/fa";
 import { LuDownload } from "react-icons/lu";
 import { IoSearch } from "react-icons/io5";
 import useAppData from "../../Hooks/useAppsData";
 import { Link } from "react-router";
+import Loding from "../Loding/Loding";
 
 const Apps = () => {
   const [search, setSearch] = useState("");
+  const [searching, setSearching] = useState(false);
   const { apps } = useAppData();
+  const [loading, setLoading] = useState(true);
 
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setSearch(value);
+    setSearching(true);
+
+    setTimeout(() => {
+      setSearching(false);
+    }, 500);
+  };
+
+  useEffect(() => {
+    if (apps && apps.length > 0) {
+      setLoading(false);
+    }
+  }, [apps]);
+  if (loading) {
+    return <Loding />;
+  }
   const term = search.trim().toLocaleLowerCase();
 
   const searchApp = term
@@ -29,22 +50,25 @@ const Apps = () => {
         </h1>
         <label className="input ">
           <IoSearch />
+          {searching && <Loding />}
           <input
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => {
+              setSearch(e.target.value), { handleSearch };
+            }}
             type="search"
             placeholder="Search apps"
           />
         </label>
       </div>
       <div>
-        <div className="text-center grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-5 p-2  w-[85%] mx-auto mt-6 justify-center">
+        <div className="text-center grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-5 p-2  md:w-[85%] mx-auto mt-6 justify-center">
           {searchApp.length > 0 ? (
             searchApp.map((app) => (
-              <Link to={`/appDetails/${app.id}`}>
+              <Link key={app.title} to={`/appDetails/${app.id}`}>
                 <div
                   key={apps.title}
-                  className="card w-68 p-4 shadow-xl/30 bg-white  hover:scale-105 transition ease-out"
+                  className="card md:w-68 p-4 shadow-xl/30 bg-white  hover:scale-105 transition ease-out"
                 >
                   <figure className=" h-[80%] rounded-xl">
                     <img className=" h-full w-fit" src={app.image} />

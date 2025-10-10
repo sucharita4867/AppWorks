@@ -1,11 +1,22 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
 import { LuDownload } from "react-icons/lu";
 import { NavLink } from "react-router";
+import Loding from "../Loding/Loding";
 const HomeApp = ({ data }) => {
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    if (data && data.length > 0) {
+      setLoading(false);
+    }
+  }, [data]);
+
+  if (loading) {
+    return <Loding />;
+  }
   return (
-    <div className="py-10 bg-[#d2d2d25e] border">
+    <div className="py-10 bg-[#d2d2d25e] ">
       <h1 className="text-5xl font-semibold text-center">Trending Apps</h1>
       <p className="text-center mt-4 text-gray-600 p-2">
         Explore All Trending Apps on the Market developed by us
