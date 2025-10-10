@@ -2,10 +2,11 @@ import React from "react";
 import { createBrowserRouter } from "react-router";
 import Root from "../Pages/Root/Root";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
-import Home from "../Pages/Home/home";
 import Apps from "../Pages/Apps/Apps";
 import Installation from "../Pages/Installation/Installation";
 import AppDetails from "../Pages/AppDetails/AppDetails";
+import Home from "../Pages/Home/Home";
+import AppError from "../Pages/AppError/AppError";
 
 const lodeData = async () => {
   const response = await fetch("../AppPageData.json");
@@ -22,7 +23,7 @@ export const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
-    errorElement: <ErrorPage></ErrorPage>,
+    errorElement: <ErrorPage />,
     children: [
       {
         loader: appPageData,
@@ -41,12 +42,9 @@ export const router = createBrowserRouter([
       },
       {
         path: "/appDetails/:id",
-        element: <AppDetails></AppDetails>,
+        element: <AppDetails />,
       },
-      {
-        path: "*",
-        Component: ErrorPage,
-      },
+      { path: "*", element: <ErrorPage /> },
     ],
   },
 ]);

@@ -17,6 +17,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import AppError from "../AppError/AppError";
 const AppDetails = () => {
   const { id } = useParams();
   const [installed, setInstalled] = useState(false);
@@ -26,6 +27,14 @@ const AppDetails = () => {
   if (loading) {
     return <p>Loading...</p>;
   }
+  // ============
+
+  if (!app) {
+    return <AppError />;
+  }
+
+  // ============
+
   const handleInstallationPage = () => {
     const existingList = JSON.parse(localStorage.getItem("instal"));
     let updateList = [];

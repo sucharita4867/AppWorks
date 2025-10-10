@@ -1,12 +1,14 @@
 import React from "react";
-import logoImg from "../../assets/logo.png";
+// import logoImg from "../../assets/logo.png";
 const Footer = () => {
   return (
-    <footer className="footer footer-horizontal footer-center text-white bg-[#001931]  rounded p-10 ">
-      <div className="flex bg-none items-center gap-2 btn  border-none">
-        <img className="md:w-[60%] w-[20%] h-[70%]" src={logoImg} alt="" />
-        <a className="text-xl">HERO.IO</a>
-      </div>
+    <footer className="footer footer-horizontal text-white footer-center bg-[#001931] rounded p-10">
+      <nav className="grid grid-flow-col gap-4">
+        <a className="link link-hover">About us</a>
+        <a className="link link-hover">Contact</a>
+        <a className="link link-hover">Jobs</a>
+        <a className="link link-hover">Press kit</a>
+      </nav>
       <nav>
         <div className="grid grid-flow-col gap-4">
           <a>
@@ -45,7 +47,10 @@ const Footer = () => {
         </div>
       </nav>
       <aside>
-        <p>Copyright © 2025 - All right reserved</p>
+        <p>
+          Copyright © {new Date().getFullYear()} - All right reserved by ACME
+          Industries Ltd
+        </p>
       </aside>
     </footer>
   );

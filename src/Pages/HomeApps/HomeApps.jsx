@@ -11,7 +11,6 @@ const HomeApps = ({ data }) => {
           <HomeApp key={singleData.title} singleData={singleData}></HomeApp>
         ))} */}
         <HomeApp data={data}></HomeApp>
-        <Apps data={data}></Apps>
       </Suspense>
     </div>
   );

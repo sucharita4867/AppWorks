@@ -1,5 +1,6 @@
 import React from "react";
 import errorImg from "../../assets/error-404.png";
+import { NavLink } from "react-router";
 const ErrorPage = () => {
   return (
     <div className=" p-4">
@@ -13,9 +14,12 @@ const ErrorPage = () => {
         The page you are looking for is not available.
       </p>
       <div className=" flex p-3 justify-center items-center gap-2 text-white ">
-        <button className="rounded-sm  px-4 py-2 bg-linear-to-t from-[#9F62F2] to-[#632EE3]">
+        <NavLink
+          to="/apps"
+          className="rounded-sm  px-4 py-2 bg-linear-to-t from-[#9F62F2] to-[#632EE3]"
+        >
           Go Back!
-        </button>
+        </NavLink>
       </div>
     </div>
   );

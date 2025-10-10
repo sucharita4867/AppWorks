@@ -5,7 +5,7 @@ import { LuDownload } from "react-icons/lu";
 import { NavLink } from "react-router";
 const HomeApp = ({ data }) => {
   return (
-    <div className="py-10 bg-[#d2d2d25e]">
+    <div className="py-10 bg-[#d2d2d25e] border">
       <h1 className="text-5xl font-semibold text-center">Trending Apps</h1>
       <p className="text-center mt-4 text-gray-600 p-2">
         Explore All Trending Apps on the Market developed by us
